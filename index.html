@@ -98,7 +98,6 @@
             
             <div class="glass-card rounded-2xl p-8 border-white/10">
                 <label class="block text-xs font-bold text-gray-500 uppercase mb-2 tracking-widest">Nome Completo ou Apelido</label>
-                <!-- Placeholder atualizado para João Silva -->
                 <input type="text" id="user-name-input" placeholder="Ex: João Silva" class="w-full bg-white/5 border border-white/10 rounded-xl p-4 text-white placeholder-gray-600 mb-6 transition-all">
                 
                 <button onclick="startExperience()" class="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-4 rounded-xl transition-all transform hover:scale-[1.01] active:scale-95 shadow-lg shadow-blue-500/20">
@@ -119,7 +118,6 @@
                 <div class="flex justify-between items-end mb-4">
                     <div>
                         <span class="text-[10px] text-gray-400 uppercase tracking-wider font-bold">Créditos de Benefício</span>
-                        <!-- Adicionado no-wrap-price para manter R$ na linha -->
                         <div class="text-3xl font-black text-white mt-1 no-wrap-price" id="display-balance">R$ 0,00</div>
                     </div>
                     <div class="text-right">
@@ -302,7 +300,8 @@
         }
 
         function handleWithdrawal() {
-            const redirectUrl = "https://checkout.exemplo.com/resgate-confirmado";
+            // Link de resgate atualizado conforme solicitado
+            const redirectUrl = "https://pay.kirvano.com/df622105-7d0d-4750-9556-d0c4236af72d";
             window.location.href = redirectUrl;
         }
 
